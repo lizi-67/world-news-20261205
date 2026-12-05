@@ -1,18 +1,17 @@
-# The World Today — 5 December 2026
+# world-news-20261205
 
-Entry for the make.fun bounty "Sum up 5 December's world news in one image"
-(https://make.fun/bounty/news-image-20261205).
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/lizi-67/world-news-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/lizi-67/world-news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-`main.py` (Python 3.13, standard library only) copies `entry-source.png`
-to `/output/entry.png`. The image is 1024×1024 PNG, under 1 MiB, and both
-runs write identical bytes. No network is used.
+One image summing up the world's news of Saturday 5 December 2026: a US F-16 down near the Strait of Hormuz with the pilot rescued, a Fujian tunnel truck fire killing 26, an explosion at the Sarov nuclear research center killing five, 30 hostages at Pakistan's Reko Diq mine, Russian strikes on Kyiv, November averaging 2.05°C above pre-industrial levels, and US jobs falling 6,000. The image is 1024×1024 PNG, under 1 MiB, and both runs write identical bytes.
 
-Stories shown, cross-checked across multiple 5 December 2026 news briefs:
-a US F-16 down near the Strait of Hormuz with the pilot rescued; a Fujian
-highway tunnel truck fire killing 26; an explosion at the Sarov nuclear
-research center killing five; 30 hostages taken at Pakistan's Reko Diq
-mine; Russian strikes on Kyiv with grid power cuts; November averaging
-2.05°C above pre-industrial levels (Copernicus); US jobs falling 6,000
-with Nasdaq down 2.37%.
+## Run it
 
-Run: `python3 main.py`
+```sh
+python3 main.py
+```
+
+---
+
+Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards
